@@ -1,0 +1,21 @@
+
+{
+  "name": "arm-poc-marketplace",
+  "interface": {
+    "displayName": "Arm Plugin POC Marketplace"
+  },
+  "plugins": [
+    {
+      "name": "arm-docs-poc",
+      "source": {
+        "source": "local",
+        "path": "./plugins/arm-docs-poc"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

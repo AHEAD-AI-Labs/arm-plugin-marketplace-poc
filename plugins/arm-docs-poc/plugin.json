@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "arm-docs-poc",
+  "version": "0.1.0",
+  "description": "Arm proof of concept for governed plugin publishing and documentation search."
+}
