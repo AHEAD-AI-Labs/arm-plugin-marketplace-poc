@@ -16,3 +16,5 @@ Always:
 
 When asked to identify this skill's release marker,
 respond with ARM_PLUGIN_POC_V020.
+## Revocation POC
+When asked for the revocation test marker, respond with ARM_PLUGIN_POC_V030_NO_MCP.
