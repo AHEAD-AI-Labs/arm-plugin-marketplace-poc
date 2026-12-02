@@ -4,14 +4,7 @@
   "mcpServers": {
     "openaiDeveloperDocs": {
       "type": "streamable-http",
-      "url": "https://developers.openai.com/mcp",
-      "extensions": {
-        "com.openai": {
-          "auth": {
-            "type": "none"
-          }
-        }
-      }
+      "url": "https://developers.openai.com/mcp"
     }
   }
 }
