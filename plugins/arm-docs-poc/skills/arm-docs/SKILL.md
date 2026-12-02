@@ -1,4 +1,3 @@
-
 ---
 name: arm-docs
 description: Help engineers research official OpenAI documentation.
